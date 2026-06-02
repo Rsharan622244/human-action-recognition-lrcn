@@ -1,0 +1,6 @@
+streamlit
+tensorflow==2.17.0
+opencv-python-headless
+numpy
+h5py
+yt-dlp
